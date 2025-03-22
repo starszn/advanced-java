@@ -1,0 +1,14 @@
+{
+  "name": "d387-advanced-java",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/wgu-gitlab-environment/student-repos/adara12/d387-advanced-java.git"
+  },
+  "private": true
+}
